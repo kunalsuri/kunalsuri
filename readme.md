@@ -4,7 +4,7 @@
 
 <h3> I ❤️ Open-Source and Leveraging AI-powered Technologies to Solve Real-World Challenges </h3>
 
-<h4> Computer Scientist · Manager for European R&D / Innovation Projects at <a href="https://list.cea.fr/en/">CEA</a>, France </h4>
+<h4> Computer Scientist · Manager for European R&D Projects at <a href="https://list.cea.fr/en/">CEA</a>, France </h4>
 
 <br>
 
@@ -17,11 +17,18 @@
 
 <br>
 
----
+## 🌱 Area of interest
+
+🤖 Fundamentals of AI-powered Software Engineering (SE) &nbsp; ++ &nbsp; Agentic Systems &nbsp; ++ &nbsp; Agentic Software Factories <br/>
+🛡️ Trustworthiness in AI-powered SE &nbsp; ++ &nbsp; Agentic Systems <br/>
+📖 Applications of AI-powered SE to **[Digital Twins](https://en.wikipedia.org/wiki/Digital_twin)** with a focus on **[Industry 4.0 / 5.0](https://www.plattform-i40.de/IP/Navigation/EN/Industrie40/WhatIsIndustrie40/what-is-industrie40.html)**
+
+<br>
+
 
 <div>
 
-## 👨‍💻 A few lines about me
+## 👨‍💻 A few lines about my work
 
 💪 Spearheading complex cross-functional **European R&D / Innovation projects** funded by the<br/>**[European Commission](https://commission.europa.eu/index_en)** from the **[CEA-List](https://list.cea.fr/en/)** side, orchestrating collaborative efforts across multi-faceted teams in EU <br/>
 
@@ -33,43 +40,23 @@
 
 <br>
 
----
 
-## 🌱 Area of interest
-
-🤖 Fundamentals of AI-powered Software Engineering (SE) &nbsp; ++ &nbsp; Agentic Systems &nbsp; ++ &nbsp; Agentic Software Factories <br/>
-🛡️ Trustworthiness in AI-powered SE &nbsp; ++ &nbsp; Agentic Systems <br/>
-📖 Applications of AI-powered SE to **[Digital Twins](https://en.wikipedia.org/wiki/Digital_twin)** with a focus on **[Industry 4.0 / 5.0](https://www.plattform-i40.de/IP/Navigation/EN/Industrie40/WhatIsIndustrie40/what-is-industrie40.html)**
-
-<br>
-
----
-
-## 💻 Fav. Tech Stack / Tools
+### 💻 Fav. Tech Stack / Tools
 
 <div align="center">
 
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97706?style=flat-square&logo=anthropic&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75C2?style=flat-square&logo=googlegemini&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=flat-square&logo=google&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
 </div>
 
 <br>
 
----
 
-## 💡 Latest Posts / Ideas on Tech, Innovation, and Society
+### 💡 Latest Posts / Ideas on Tech, Innovation, and Society
 
 <div align="center">
 
@@ -80,7 +67,6 @@
 
 <br>
 
----
 
 ## 📊 GitHub Stats
 
@@ -101,8 +87,6 @@
 </div>
 
 <br>
-
----
 
 ## Articles: EU's Tech & AI Strategy
 
