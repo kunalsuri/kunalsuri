@@ -16,6 +16,7 @@
 </div>
 
 <br>
+<br>
 
 ## 🌱 Area of interest
 
@@ -23,8 +24,9 @@
 🛡️ Trustworthiness in AI-powered SE &nbsp; ++ &nbsp; Agentic Systems <br/>
 📖 Applications of AI-powered SE to **[Digital Twins](https://en.wikipedia.org/wiki/Digital_twin)** with a focus on **[Industry 4.0 / 5.0](https://www.plattform-i40.de/IP/Navigation/EN/Industrie40/WhatIsIndustrie40/what-is-industrie40.html)**
 
-<br>
 
+<br>
+<br>
 
 <div>
 
@@ -38,6 +40,8 @@
 
 </div>
 
+
+<br>
 <br>
 
 
@@ -53,6 +57,8 @@
 
 </div>
 
+
+<br>
 <br>
 
 
@@ -65,6 +71,7 @@
 
 </div>
 
+<br>
 <br>
 
 
@@ -86,6 +93,7 @@
 
 </div>
 
+<br>
 <br>
 
 ## Articles: EU's Tech & AI Strategy
